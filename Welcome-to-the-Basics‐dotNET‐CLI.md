@@ -35,7 +35,7 @@ _PS D:\dotNET>_ `dotnet new console -o DemoApp `
 • add relation by this cmd 
 
 
-_ PS D:\dotNET>_ ` dotnet sln add DemoApp`
+_PS D:\dotNET>_ ` dotnet sln add DemoApp`
 
 ![image](https://github.com/Amir0055/Basics-dotNET-CLI/assets/93008466/65303e10-c497-4578-91a6-3881ef958c9c)
 ![Capture d’écran (596)](https://github.com/Amir0055/Basics-dotNET-CLI/assets/93008466/2b5e7f01-0ad3-4215-a740-37731427d159)
@@ -45,9 +45,9 @@ _ PS D:\dotNET>_ ` dotnet sln add DemoApp`
 
 •try add Class Library that will contient the library
 
-_  PS D:\dotNET>_ ` dotnet new classlib -o DemoLib`  //by default is going to be C# //-o [name-output]
+ _PS D:\dotNET>_ ` dotnet new classlib -o DemoLib`  //by default is going to be C# //-o [name-output]
 
- _ PS D:\dotNET>_ ` dotnet sln add DemoLib`
+ _PS D:\dotNET>_ ` dotnet sln add DemoLib`
 
 ![image](https://github.com/Amir0055/Basics-dotNET-CLI/assets/93008466/c4c0d214-0187-448d-9fa8-9090e9cc41e4)
 
@@ -55,7 +55,7 @@ _  PS D:\dotNET>_ ` dotnet new classlib -o DemoLib`  //by default is going to be
  
  _PS D:\dotNET>_ ` cd DemoLib`
 
-_ PS D:\dotNET\DemoLib>_ ` dotnet add package Dapper`
+ _PS D:\dotNET\DemoLib>_ ` dotnet add package Dapper`
 
 > try to open .csproj of DemoLib u find that the package he add successfully
 
@@ -66,7 +66,7 @@ _ PS D:\dotNET\DemoLib>_ ` dotnet add package Dapper`
 
 
  _PS D:\dotNET>_ ` cd DemoApp`
-_PS D:\dotNET\DemoApp>_ ` dotnet add reference ../DemoLib/demoLib.csproj`//Specifie l'emplacement du .csproj of the project u want to reffer with
+ _PS D:\dotNET\DemoApp>_ ` dotnet add reference ../DemoLib/demoLib.csproj`//Specifie l'emplacement du .csproj of the project u want to reffer with
 
 
 ![Capture d'écran 2024-01-21 120534](https://github.com/Amir0055/Basics-dotNET-CLI/assets/93008466/effecbb9-33fd-497d-895a-97097b52a7e7)
