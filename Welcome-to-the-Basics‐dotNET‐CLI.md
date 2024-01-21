@@ -16,7 +16,7 @@ _PS D:\dotNET>_ `dotnet new sln`
 • faire creation cosole Project 
 
 
-PS D:\dotNET>`dotnet new console -o DemoApp `
+__PS D:\dotNET>__`dotnet new console -o DemoApp `
 
 ![image](https://github.com/Amir0055/Basics-dotNET-CLI/assets/93008466/311b7140-d9b9-4d61-affb-94c4f83e5f42)
 
@@ -35,7 +35,7 @@ PS D:\dotNET>`dotnet new console -o DemoApp `
 • add relation by this cmd 
 
 
- PS D:\dotNET>` dotnet sln add DemoApp`
+_ PS D:\dotNET>_` dotnet sln add DemoApp`
 
 ![image](https://github.com/Amir0055/Basics-dotNET-CLI/assets/93008466/65303e10-c497-4578-91a6-3881ef958c9c)
 ![Capture d’écran (596)](https://github.com/Amir0055/Basics-dotNET-CLI/assets/93008466/2b5e7f01-0ad3-4215-a740-37731427d159)
@@ -45,17 +45,17 @@ PS D:\dotNET>`dotnet new console -o DemoApp `
 
 •try add Class Library that will contient the library
 
-  PS D:\dotNET>` dotnet new classlib -o DemoLib`  //by default is going to be C# //-o [name-output]
+_  PS D:\dotNET>_` dotnet new classlib -o DemoLib`  //by default is going to be C# //-o [name-output]
 
-  PS D:\dotNET>` dotnet sln add DemoLib`
+ _ PS D:\dotNET>_` dotnet sln add DemoLib`
 
 ![image](https://github.com/Amir0055/Basics-dotNET-CLI/assets/93008466/c4c0d214-0187-448d-9fa8-9090e9cc41e4)
 
 • add package in DemoLib Project
  
- PS D:\dotNET>` cd DemoLib`
+ _PS D:\dotNET>_` cd DemoLib`
 
- PS D:\dotNET\DemoLib>` dotnet add package Dapper`
+_ PS D:\dotNET\DemoLib>_` dotnet add package Dapper`
 
 > try to open .csproj of DemoLib u find that the package he add successfully
 
@@ -65,8 +65,8 @@ PS D:\dotNET>`dotnet new console -o DemoApp `
 • add reference bettwen DemoApp-->DemoLib
 
 
-`PS D:\dotNET> cd DemoApp`
-`PS D:\dotNET\DemoApp> dotnet add reference ../DemoLib/demoLib.csproj`//Specifie l'emplacement du .csproj of the project u want to reffer with
+ _PS D:\dotNET>_` cd DemoApp`
+_PS D:\dotNET\DemoApp>_` dotnet add reference ../DemoLib/demoLib.csproj`//Specifie l'emplacement du .csproj of the project u want to reffer with
 
 
 ![Capture d'écran 2024-01-21 120534](https://github.com/Amir0055/Basics-dotNET-CLI/assets/93008466/effecbb9-33fd-497d-895a-97097b52a7e7)
@@ -75,24 +75,31 @@ PS D:\dotNET>`dotnet new console -o DemoApp `
 
 ===> 🔢 we still don't have Bean directory 👍 
 
-1. `PS D:\dotNET\DemoApp> dotnet restore` // he will delete all the Nuget Package 
+1. _PS D:\dotNET\DemoApp>_` dotnet restore` // he will delete all the Nuget Package 
 
 ![image](https://github.com/Amir0055/Basics-dotNET-CLI/assets/93008466/6b7de090-3a88-4308-9276-7ba438eba53c)
 
 Before Execute the build cmd **D:\dotNET\DemoApp\bin\Debug\net7.0** _is empty_
 
-2. `PS D:\dotNET\DemoApp> dotnet build`// he will make dotnet restore anyway
+2. _PS D:\dotNET\DemoApp>_` dotnet build`// he will make dotnet restore anyway
 
 ![image](https://github.com/Amir0055/Basics-dotNET-CLI/assets/93008466/d35ddbf3-6308-4d5b-bfc7-b8f804988c9f)
 
-3.`PS D:\dotNET\DemoApp> dotnet clean`//will remove the all temp file 
+3._PS D:\dotNET\DemoApp>_` dotnet clean`//will remove the all temp file 
 =>will delete all files in D:\dotNET\DemoApp\bin\Debug\net7.0
 
-4. `PS D:\dotNET\DemoApp> dotnet run` will make build automatic
+4. _PS D:\dotNET\DemoApp>_` dotnet run` will make build automatic
 
 * Create OutPut Project  doc microsoft /core/rid-catalog specifier run identifier
-cmd : `PS D:\dotNET\DemoApp> dotnet publish -p:PublishSingleFile=true -r win-x64 --self-contained false`
-understand cmd : [PublishSingleFile=true] : mean extratct all file in only One  || [win-x64] :specifier run identifier ||[--self-contained false] :this framework depended is just app not .NET.CORE with it (but u should suppose u have it in the machine u test on it .exe || if u dont just turn it true and the size of the .exe he will grow up and will have .NET 7 deppendencie inside it =>run it in any machine doesn't matter)
+
+ _PS D:\dotNET\DemoApp>_` dotnet publish -p:PublishSingleFile=true -r win-x64 --self-contained false`
+
+understand cmd :
+  [PublishSingleFile=true] : mean extratct all file in only One 
+  [win-x64] :specifier run identifier 
+  [--self-contained false] :this framework depended is just app not .NET.CORE with it (but u should suppose u have it in the machine u test on it .exe
+  if u dont just turn it true and the size of the .exe he will grow up and will have .NET 7 deppendencie inside it =>run it in any machine doesn't matter)
+
 ![image](https://github.com/Amir0055/Basics-dotNET-CLI/assets/93008466/715a693a-f8a2-4764-a7c1-e39e965442b5)
 
 * dive into the folder created ./publish
