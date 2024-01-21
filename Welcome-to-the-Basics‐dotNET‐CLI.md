@@ -26,6 +26,8 @@ PS D:\dotNET>`dotnet new console -o DemoApp `
 
  
 > if u open the solution his empty cause he didn't have any ping reference 
+
+
 ![image](https://github.com/Amir0055/Basics-dotNET-CLI/assets/93008466/c9241325-477d-47ac-b435-1e3ebbe20071)
 
 ==>there is no relation betwen the Solution and the console project Now !!!
