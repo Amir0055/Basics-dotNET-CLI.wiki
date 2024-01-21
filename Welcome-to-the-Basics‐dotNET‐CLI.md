@@ -45,16 +45,18 @@ PS D:\dotNET>`dotnet new console -o DemoApp `
 
 •try add Class Library that will contient the library
 
- `PS D:\dotNET> dotnet new classlib -o DemoLib`  //by default is going to be C# //-o [name-output]
+  PS D:\dotNET>` dotnet new classlib -o DemoLib`  //by default is going to be C# //-o [name-output]
 
- `PS D:\dotNET> dotnet sln add DemoLib`
+  PS D:\dotNET>` dotnet sln add DemoLib`
 
 ![image](https://github.com/Amir0055/Basics-dotNET-CLI/assets/93008466/c4c0d214-0187-448d-9fa8-9090e9cc41e4)
 
 • add package in DemoLib Project
-cmd : 
-`PS D:\dotNET> cd DemoLib`
-`PS D:\dotNET\DemoLib> dotnet add package Dapper`
+ 
+ PS D:\dotNET>` cd DemoLib`
+
+ PS D:\dotNET\DemoLib>` dotnet add package Dapper`
+
 > try to open .csproj of DemoLib u find that the package he add successfully
 
 ![Capture d'écran 2024-01-21 115604](https://github.com/Amir0055/Basics-dotNET-CLI/assets/93008466/84bea887-73e7-431e-979c-e46d67a7f353)
