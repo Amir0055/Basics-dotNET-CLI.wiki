@@ -46,6 +46,7 @@ PS D:\dotNET>`dotnet new console -o DemoApp `
 •try add Class Library that will contient the library
 
  `PS D:\dotNET> dotnet new classlib -o DemoLib`  //by default is going to be C# //-o [name-output]
+
  `PS D:\dotNET> dotnet sln add DemoLib`
 
 ![image](https://github.com/Amir0055/Basics-dotNET-CLI/assets/93008466/c4c0d214-0187-448d-9fa8-9090e9cc41e4)
