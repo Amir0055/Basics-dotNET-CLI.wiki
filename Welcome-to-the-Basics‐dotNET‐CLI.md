@@ -3,7 +3,7 @@
 • Check dotNET version and info 
 
 
-**PS D:\dotNET>** `dotnet --info`
+ `dotnet --info`
 ![Capture d'écran 2024-01-20 235746](https://github.com/Amir0055/Basics-dotNET-CLI/assets/93008466/002cc5e8-00a2-408e-9a1d-9843721447a6)
 
 
