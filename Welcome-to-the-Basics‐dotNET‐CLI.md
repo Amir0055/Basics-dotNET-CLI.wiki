@@ -104,19 +104,20 @@ Before Execute the build cmd **D:\dotNET\DemoApp\bin\Debug\net7.0** _is empty_
   ○[win-x64] :specifier run identifier 
 
 
-  ○[--self-contained false] :this is mean framework depended is just app don't have .NET.CORE with it 
+  ○[--self-contained false] :this is mean the app not depended by Library of the framework (.NET.CORE,..) [but u should suppose u have it in the machine u test on it .exe]
 
 
-(but u should suppose u have it in the machine u test on it .exe if u dont just turn it true and the size of the .exe he will grow up and will have .NET 7 deppendencie inside it =>run it in any machine doesn't matter)
+( if u dont just turn it true and the size of the .exe he will grow up and will have .NET 7 deppendencie inside it =>run it in any machine doesn't matter)
+
 
 ![image](https://github.com/Amir0055/Basics-dotNET-CLI/assets/93008466/715a693a-f8a2-4764-a7c1-e39e965442b5)
 
 * dive into the folder created ./publish
 ![image](https://github.com/Amir0055/Basics-dotNET-CLI/assets/93008466/56b57252-61c4-4f2d-a28d-b5b5ee85b983)
 
-♦DemoApp.exe :executable file 
+♦ _**DemoApp.exe**_ :executable file 
 
-♦DemoApp.pdb :debuging in production file(in real time)
+♦ _**DemoApp.pdb**_ :debuging in production file(in real time)
 
-♦DemoLib.pdb :debuging in production file(in real time)
+♦ _**DemoLib.pdb**_ :debuging in production file(in real time)
 
