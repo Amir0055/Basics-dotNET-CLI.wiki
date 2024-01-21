@@ -75,13 +75,13 @@ _PS D:\dotNET>_ ` dotnet sln add DemoApp`
 
 ===> 🔢 we still don't have Bean directory 👍 
 
-1. _PS D:\dotNET\DemoApp>_ ` dotnet restore` // he will delete all the Nuget Package 
+1. _PS D:\dotNET\DemoApp>_ ` dotnet restore` //you initiate the process of restoring dependencies for that project in csproj file
 
 ![image](https://github.com/Amir0055/Basics-dotNET-CLI/assets/93008466/6b7de090-3a88-4308-9276-7ba438eba53c)
 
 Before Execute the build cmd **D:\dotNET\DemoApp\bin\Debug\net7.0** _is empty_
 
-2. _PS D:\dotNET\DemoApp>_ ` dotnet build`// he will make dotnet restore anyway
+2. _PS D:\dotNET\DemoApp>_ ` dotnet build`// he will make dotnet restore automatic
 
 ![image](https://github.com/Amir0055/Basics-dotNET-CLI/assets/93008466/d35ddbf3-6308-4d5b-bfc7-b8f804988c9f)
 
