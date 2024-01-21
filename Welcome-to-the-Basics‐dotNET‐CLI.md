@@ -10,7 +10,7 @@
 • create new dotNET solution (that by default take the folder name as solution ]
 
 
-**PS D:\dotNET>** `dotnet new sln`  
+_PS D:\dotNET>_ `dotnet new sln`  
 ![Capture d'écran 2024-01-21 000112](https://github.com/Amir0055/Basics-dotNET-CLI/assets/93008466/a8e3be81-bc63-45d3-ba54-c42b37df14f1)
 
 • faire creation cosole Project 
