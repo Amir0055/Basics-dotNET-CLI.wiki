@@ -8,14 +8,20 @@
 
 
 • create new dotNET solution (that by default take the folder name as solution ]
-cmd : PS D:\dotNET>`dotnet new sln`  
+
+
+` PS D:\dotNET>`dotnet new sln`  
 ![Capture d'écran 2024-01-21 000112](https://github.com/Amir0055/Basics-dotNET-CLI/assets/93008466/a8e3be81-bc63-45d3-ba54-c42b37df14f1)
 
 • faire creation cosole Project 
-cmd : PS D:\dotNET>dotnet new console -o DemoApp 
+
+
+PS D:\dotNET>`dotnet new console -o DemoApp `
+
 ![image](https://github.com/Amir0055/Basics-dotNET-CLI/assets/93008466/311b7140-d9b9-4d61-affb-94c4f83e5f42)
 
 > the .csproj contient the confugiration of that project !!!
+
 ![image](https://github.com/Amir0055/Basics-dotNET-CLI/assets/93008466/68466250-327f-468f-aa43-8bb222fd9477)
 
  
@@ -25,6 +31,8 @@ cmd : PS D:\dotNET>dotnet new console -o DemoApp
 ==>there is no relation betwen the Solution and the console project Now !!!
 
 • add relation by this cmd 
+
+
 cmd : `PS D:\dotNET> dotnet sln add DemoApp`
 ![image](https://github.com/Amir0055/Basics-dotNET-CLI/assets/93008466/65303e10-c497-4578-91a6-3881ef958c9c)
 ![Capture d’écran (596)](https://github.com/Amir0055/Basics-dotNET-CLI/assets/93008466/2b5e7f01-0ad3-4215-a740-37731427d159)
@@ -34,8 +42,9 @@ cmd : `PS D:\dotNET> dotnet sln add DemoApp`
 
 •try add Class Library that will contient the library
 
-cmd : `PS D:\dotNET> dotnet new classlib -o DemoLib`  //by default is going to be C# //-o [name-output]
-cmd : `PS D:\dotNET> dotnet sln add DemoLib`
+ `PS D:\dotNET> dotnet new classlib -o DemoLib`  //by default is going to be C# //-o [name-output]
+ `PS D:\dotNET> dotnet sln add DemoLib`
+
 ![image](https://github.com/Amir0055/Basics-dotNET-CLI/assets/93008466/c4c0d214-0187-448d-9fa8-9090e9cc41e4)
 
 • add package in DemoLib Project
@@ -48,20 +57,28 @@ cmd :
 ==>there is no relation with DemoLib Project Now (no one can see what he has inside it)!!!
 
 • add reference bettwen DemoApp-->DemoLib
-cmd : 
+
+
 `PS D:\dotNET> cd DemoApp`
 `PS D:\dotNET\DemoApp> dotnet add reference ../DemoLib/demoLib.csproj`//Specifie l'emplacement du .csproj of the project u want to reffer with
 
+
 ![Capture d'écran 2024-01-21 120534](https://github.com/Amir0055/Basics-dotNET-CLI/assets/93008466/effecbb9-33fd-497d-895a-97097b52a7e7)
+
 > if u want to remove reference just remove the 3 line in the red cercle
 
-===> we still don't have Bean directory 
+===> 🔢 we still don't have Bean directory 👍 
+
 1. `PS D:\dotNET\DemoApp> dotnet restore` // he will delete all the Nuget Package 
+
 ![image](https://github.com/Amir0055/Basics-dotNET-CLI/assets/93008466/6b7de090-3a88-4308-9276-7ba438eba53c)
 
-Before Execute the build cmd D:\dotNET\DemoApp\bin\Debug\net7.0 is empty
+Before Execute the build cmd **D:\dotNET\DemoApp\bin\Debug\net7.0** _is empty_
+
 2. `PS D:\dotNET\DemoApp> dotnet build`// he will make dotnet restore anyway
+
 ![image](https://github.com/Amir0055/Basics-dotNET-CLI/assets/93008466/d35ddbf3-6308-4d5b-bfc7-b8f804988c9f)
+
 3.`PS D:\dotNET\DemoApp> dotnet clean`//will remove the all temp file 
 =>will delete all files in D:\dotNET\DemoApp\bin\Debug\net7.0
 
