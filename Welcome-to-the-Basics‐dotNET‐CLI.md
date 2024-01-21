@@ -97,16 +97,20 @@ Before Execute the build cmd **D:\dotNET\DemoApp\bin\Debug\net7.0** _is empty_
  _PS D:\dotNET\DemoApp>_ ` dotnet publish -p:PublishSingleFile=true -r win-x64 --self-contained false`
 
 understand cmd :
-  [PublishSingleFile=true] : mean extratct all file in only One 
-  [win-x64] :specifier run identifier 
-  [--self-contained false] :this framework depended is just app not .NET.CORE with it (but u should suppose u have it in the machine u test on it .exe
-  if u dont just turn it true and the size of the .exe he will grow up and will have .NET 7 deppendencie inside it =>run it in any machine doesn't matter)
+  ○[PublishSingleFile=true] : mean extratct all file in only One 
+  ○[win-x64] :specifier run identifier 
+  ○[--self-contained false] :this is mean framework depended is just app don't have .NET.CORE with it 
+
+(but u should suppose u have it in the machine u test on it .exe if u dont just turn it true and the size of the .exe he will grow up and will have .NET 7 deppendencie inside it =>run it in any machine doesn't matter)
 
 ![image](https://github.com/Amir0055/Basics-dotNET-CLI/assets/93008466/715a693a-f8a2-4764-a7c1-e39e965442b5)
 
 * dive into the folder created ./publish
 ![image](https://github.com/Amir0055/Basics-dotNET-CLI/assets/93008466/56b57252-61c4-4f2d-a28d-b5b5ee85b983)
-DemoApp.exe :executable file 
-DemoApp.pdb :debuging in production file(in real time)
-DemoLib.pdb :debuging in production file(in real time)
+
+♦DemoApp.exe :executable file 
+
+♦DemoApp.pdb :debuging in production file(in real time)
+
+♦DemoLib.pdb :debuging in production file(in real time)
 
