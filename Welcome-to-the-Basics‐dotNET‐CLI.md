@@ -96,10 +96,16 @@ Before Execute the build cmd **D:\dotNET\DemoApp\bin\Debug\net7.0** _is empty_
 
  _PS D:\dotNET\DemoApp>_ ` dotnet publish -p:PublishSingleFile=true -r win-x64 --self-contained false`
 
-understand cmd :
+
+
   ○[PublishSingleFile=true] : mean extratct all file in only One 
+
+
   ○[win-x64] :specifier run identifier 
+
+
   ○[--self-contained false] :this is mean framework depended is just app don't have .NET.CORE with it 
+
 
 (but u should suppose u have it in the machine u test on it .exe if u dont just turn it true and the size of the .exe he will grow up and will have .NET 7 deppendencie inside it =>run it in any machine doesn't matter)
 
