@@ -1,4 +1,4 @@
-Welcome to the Basics-dotNET-CLI wiki!
+
 
 • Check dotNET version and info :
 cmd :`PS D:\dotNET> dotnet --info`
