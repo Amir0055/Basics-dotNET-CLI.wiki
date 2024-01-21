@@ -35,7 +35,7 @@ PS D:\dotNET>`dotnet new console -o DemoApp `
 • add relation by this cmd 
 
 
-`PS D:\dotNET> dotnet sln add DemoApp`
+ PS D:\dotNET>` dotnet sln add DemoApp`
 
 ![image](https://github.com/Amir0055/Basics-dotNET-CLI/assets/93008466/65303e10-c497-4578-91a6-3881ef958c9c)
 ![Capture d’écran (596)](https://github.com/Amir0055/Basics-dotNET-CLI/assets/93008466/2b5e7f01-0ad3-4215-a740-37731427d159)
